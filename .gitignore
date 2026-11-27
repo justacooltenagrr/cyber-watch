@@ -1,0 +1,31 @@
+# Wi-Fi secrets (copy secrets.example.h -> secrets.h locally)
+Final code/cyber_watch/secrets.h
+secrets.h
+
+# Backups & archives
+*.bak
+*.zip
+*.orig
+
+# Android Studio / Gradle local & build artifacts
+cyberwatch_companion/local.properties
+local.properties
+.gradle/
+build/
+app/build/
+.idea/
+*.iml
+captures/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# OS & Arduino build artifacts
+.DS_Store
+Thumbs.db
+*.bin
+*.elf
+*.map
